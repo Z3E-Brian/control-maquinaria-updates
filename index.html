@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A5C2A">
+<title>Control de Maquinaria · App del operario</title>
+<link rel="icon" href="icono.png">
+<style>
+  :root{color-scheme:light}
+  *{box-sizing:border-box}
+  body{margin:0;background:#EEF2EF;color:#17201A;font:18px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{background:#0A5C2A;color:#fff;text-align:center;padding:36px 20px 72px}
+  header img{width:96px;height:96px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+  h1{font-size:28px;line-height:1.2;margin:16px 0 4px}
+  header p{margin:0;opacity:.85}
+  main{max-width:440px;margin:-48px auto 0;padding:0 16px 32px}
+  .tarjeta{background:#fff;border-radius:20px;padding:24px 20px;box-shadow:0 6px 24px rgba(16,40,24,.10)}
+  .boton{display:block;background:#0B8A34;color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:21px;border-radius:14px;padding:16px}
+  .boton:active{background:#06461B}
+  .nota{text-align:center;color:#5B675F;font-size:15px;margin:10px 0 0}
+  h2{font-size:18px;margin:28px 0 14px}
+  ol{list-style:none;margin:0;padding:0;counter-reset:paso}
+  li{counter-increment:paso;position:relative;padding:0 0 16px 46px}
+  li::before{content:counter(paso);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:#DDF3E4;color:#0A5C2A;font-weight:700;display:grid;place-items:center}
+  .aviso{background:#F4F6F5;border-radius:12px;padding:12px 14px;font-size:15px;color:#414C45;margin:4px 0 0}
+  footer{text-align:center;color:#6B776F;font-size:14px;margin-top:18px}
+</style>
+</head>
+<body>
+<header>
+  <img src="icono.png" alt="">
+  <h1>Control de Maquinaria</h1>
+  <p>App del operario para Android</p>
+</header>
+<main>
+  <section class="tarjeta">
+    <a class="boton" href="https://github.com/Z3E-Brian/control-maquinaria-updates/releases/download/app/control-maquinaria-operario.apk">Instalar en este teléfono</a>
+    <p class="nota">Solo para el personal autorizado</p>
+    <h2>Cómo instalarla</h2>
+    <ol>
+      <li>Toca <b>Instalar en este teléfono</b> y espera a que termine de bajar.</li>
+      <li>Abre el archivo que bajó.</li>
+      <li>Si el teléfono pide permiso para instalar, actívalo y vuelve atrás.</li>
+      <li>Toca <b>Instalar</b>, abre la app y entra con tu cédula y tu PIN.</li>
+    </ol>
+    <p class="aviso">Android avisa porque la app no viene de Play Store. Es normal en una app de uso interno. Las siguientes actualizaciones se hacen desde la misma app.</p>
+  </section>
+  <footer>¿Problemas? Consulta a tu supervisor.</footer>
+</main>
+</body>
+</html>
